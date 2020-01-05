@@ -158,7 +158,7 @@ Pathfinders have completed the game, and in addition to several once-a-day power
 
 ; Abilities
 
-* 50% of obtaining a mob spawner when breaking it with a Silk Touch tool
+* 50% chance of obtaining a mob spawner when breaking it with a Silk Touch tool
 
 = References =
 
