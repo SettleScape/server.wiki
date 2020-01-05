@@ -96,8 +96,8 @@ TODO
 
 * Can create custom homes with <code>/sethome WHATEVER</code>.
 * Can delete homes with <code>/delhome WHATEVER</code>.
-
-== Abilities ==
+* Can set a cosmetic hat with <code>/hat</code>.
+* Can set a custom nickname with <code>/nick</code>.
 
 == Restrictions ==
 
@@ -108,22 +108,44 @@ TODO
 = Explorer =
 
 == Requirements ==
+* Power level of 200 (you can check this value with command `/stats`)
+* $40,000 (you can check this value with command `/bal`)
+* 5 Shulker shells
+* 1 Dragon head
 
 == Limits ==
-
-== Commands ==
+* Auction house auctions allowed: 8
+* Shopchest limit amount: 40
+* Maximum jobs: 2 (same as previous rank)
+* Access to `/home bed` and 3 additional homes in total. 
+    * Use the command `/sethome putAnyNameHere` to set your additional homes. Use the command `/home putNameOfHomeToTeleportToHere` to teleport to your set home. Use the command `/delhome putNameOfHomeToDeleteHere` to delete a home.
 
 == Abilities ==
+* Ability to use the `/back` command to teleport back to the place the teleported from. (Example: after using `/home yourHome` to return home during an adventure, you can use `/back` to teleport back to your adventure)
+* Ability to use the `/ec` command to open your ender chest at any time
 
 = Pathfinder =
 
 == Requirements ==
+* Power level of 400 (you can check this value with command `/stats`)
+* $80,000 (you can check this value with command `/bal`)
+* 1 Nether star
+* 1 Conduit
 
 == Limits ==
+* Auction house auctions allowed: 10
+* Shopchest limit amount: 50
+* Maximum jobs: 3
+* Access to `/home bed` and 4 additional homes in total. 
+    * Use the command `/sethome putAnyNameHere` to set your additional homes. Use the command `/home putNameOfHomeToTeleportToHere` to teleport to your set home. Use the command `/delhome putNameOfHomeToDeleteHere` to delete a home.
 
 == Commands ==
+* Ability to extinguise yourself if on fire by using command `/ext` at any time
+* Ability to refill your hunger meeter by using command `/feed` once every 3 minutes. Shares a cooldown timer with the heal superpower.
+* Ability to refill your healthbar by using command `/heal` once every 3 minutes. Shares a cooldown timer with the feed superpower.
 
 == Abilities ==
+* 50% of obtaining a mob spawner when breaking it
 
 = References =
 
