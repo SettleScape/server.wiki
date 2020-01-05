@@ -55,7 +55,7 @@ This is the rank following Wanderer
 * craftbook.mech.lightstone.use (TODO: clarification)
 * craftbook.mech.paintingswitch.use (TODO: clarification)
 
-### Access to advanced chat features (unlikely to be a spammer) (TODO: clarifications?)
+### Access to advanced chat features (TODO: clarifications?)
 * Access to chat color
 * Access to chat format
 * Access to chat magic
