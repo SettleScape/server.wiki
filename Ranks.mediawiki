@@ -123,9 +123,10 @@ The Explorer has conquered the End, and has received the ability to access their
 * [[Jobs]]: 2 (same as previous rank)
 * Homes: 4
 
-== Abilities ==
-* Ability to use the `/back` command to teleport back to the place the teleported from. (Example: after using `/home yourHome` to return home during an adventure, you can use `/back` to teleport back to your adventure)
-* Ability to use the `/ec` command to open your ender chest at any time
+== Commands ==
+
+* Can undo their most-recent teleport with <code>/back</code>.
+* Can access their Enderchest at any time with <code>/ec</code>.
 
 = Pathfinder =
 
@@ -146,12 +147,16 @@ Pathfinders have completed the game, and in addition to several once-a-day power
 * Homes: 5
 
 == Commands ==
-* Ability to extinguise yourself if on fire by using command `/ext` at any time
-* Ability to refill your hunger meeter by using command `/feed` once every 3 minutes. Shares a cooldown timer with the heal superpower.
-* Ability to refill your healthbar by using command `/heal` once every 3 minutes. Shares a cooldown timer with the feed superpower.
+
+* Ability to extinguish yourself if on fire: <code>/ext</code>
+* Ability to refill your hunger meter: <code>/feed</code> †
+* Ability to refill your healthbar: <code>/heal</code> †
+
+† Once every 3 minutes.  Shared cooldown.
 
 == Abilities ==
-* 50% of obtaining a mob spawner when breaking it
+
+* 50% of obtaining a mob spawner when breaking it with a Silk Touch tool
 
 = References =
 
