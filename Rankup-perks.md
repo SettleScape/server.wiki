@@ -13,7 +13,7 @@
 * [What is a rank?](#what-is-a-rank)
 * [How do I rank up?](#how-do-i-rank-up)
 
-Link to the config file with all of the below permissions: https://github.com/okx-code/Rankup3/wiki/Rank-format
+Link to the config file with all of the below permissions: https://github.com/SettleScape/server/blob/master/plugins/GroupManager/worlds/world/groups.yml
 ***
 # Ranks
 ## Wanderer
