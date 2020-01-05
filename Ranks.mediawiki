@@ -79,7 +79,7 @@ This is the second rank.  It builds upon the Wanderer rank, adding simple qualit
 
 = Settler =
 
-This is the rank following Traveler
+TODO
 
 == Requirements ==
 
@@ -100,17 +100,33 @@ This is the rank following Traveler
 * Can create custom homes with <code>/sethome WHATEVER</code>.
 * Can delete homes with <code>/delhome WHATEVER</code>.
 
-TODO
-
 == Abilities ==
-
-TODO
 
 == Restrictions ==
 
 * May not create nations †
 
 † This restriction is not currently functional.
+
+= Explorer =
+
+== Requirements ==
+
+== Limits ==
+
+== Commands ==
+
+== Abilities ==
+
+= Pathfinder =
+
+== Requirements ==
+
+== Limits ==
+
+== Commands ==
+
+== Abilities ==
 
 = References =
 
