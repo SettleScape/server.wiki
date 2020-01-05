@@ -28,6 +28,7 @@ This is the rank players have when joining the server.
 ### Restrictions/Permissions
 * Allowed to be a resident of a town*
 * Allowed to create a town*
+
 *These permissions are possibly unintended as the config isn't working properly.
 
 
