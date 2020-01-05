@@ -1,0 +1,13 @@
+Welcome to SettleScape!
+
+You are currently in the server's spawn, which is located in the western half of the Great Sea.
+
+If you'd like to learn more about this server, please read the other books in this room.
+
+On the other hand, if you'd just like to dive in and start playing, turn around and head up the stairs behind you.
+
+You should have a boat in your inventory.  Pick a direction, and start sailing.  While we are far from land, the length of the voyage only makes the joy of discovery that much sweeter!
+
+Know that you can return to spawn at any time by typing <code>/spawn</code> into chat (without quotes).
+
+Good luck, Settler!
