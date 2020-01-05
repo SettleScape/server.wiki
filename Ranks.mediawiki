@@ -1,19 +1,16 @@
 Players in [[SettleScape]] have one of five primary ranks, each with certain requirements and perks.
 
-= Ranks =
+= FAQs =
 
-# [[#Wanderer|Wanderer]] (starting rank)
-# [[#Traveler|Traveler]] (2nd rank)
-# [[#Settler|Settler]] (3rd rank)
-# [[#Explorer|Explorer]] (4th rank)
-# [[#Pathfinder|Pathfinder]] (final rank)
+; What is a rank?
 
-= Frequently Asked Questions =
+: Every player begins at [[#Wanderer|Wanderer]] rank. You are able to rank up by progressing in the server and reaching various goals. Each rank has a [[mcMMO#Power level|Power level]] as well as a monetary and material cost.
 
-TODO
+; How do I rank up?
 
-* What is a rank?
-* How do I rank up?
+: After obtaining all the requirements for ranking up, use the command <code>/rankup</code>. Make sure the item requirements for the rankup are in your inventory.
+
+: CAUTION: ranking up will CONSUME the required items, so make sure you're okay with losing them before ranking up!
 
 = Wanderer =
 
