@@ -8,8 +8,12 @@ Index
 3. [Settler](#Settler) (3rd rank)
 4. [Explorer](#Explorer) (4th rank)
 5. [Pathfinder](#Pathfinder) (final rank)
+
 ## Frequently Asked Questions
 * [What is a rank?](#what-is-a-rank)
+* [How do I rank up?](#how-do-i-rank-up)
+
+Link to the config file with all of the below permissions: https://github.com/okx-code/Rankup3/wiki/Rank-format
 
 ## Wanderer
 This is the rank players have when joining the server.
@@ -30,7 +34,10 @@ This is the rank players have when joining the server.
 This is the rank following Wanderer
 
 ### Rankup requirements
-(TODO)
+* Power level of 50 (you can check this value with command `/stats`)
+* $10,000 (you can check this value with command `/bal`)
+* 5 diamonds
+* 5 obsidian blocks
 
 ### Limit increases
 * Auction house auctions allowed: 4
@@ -60,7 +67,10 @@ This is the rank following Wanderer
 This is the rank following Traveler
 
 ### Rankup requirements
-(TODO)
+* Power level of 100 (you can check this value with command `/stats`)
+* $20,000 (you can check this value with command `/bal`)
+* 5 Ghast tears
+* 5 Ender eyes
 
 ### Limit increases
 * Auction house auctions allowed: 6
@@ -81,6 +91,12 @@ This is the rank following Traveler
 
 ## Explorer
 
+### Rankup requirements
+* Power level of 200 (you can check this value with command `/stats`)
+* $40,000 (you can check this value with command `/bal`)
+* 5 Shulker shells
+* 1 Dragon head
+
 ### Limit increases
 * Auction house auctions allowed: 8
 * Shopchest limit amount: 40
@@ -92,7 +108,15 @@ This is the rank following Traveler
 * Ability to use the `/back` command to teleport back to the place the teleported from. (Example: after using `/home yourHome` to return home during an adventure, you can use `/back` to teleport back to your adventure)
 * Ability to use the `/ec` command to open your ender chest at any time
 
+
 ## Pathfinder
+
+### Rankup requirements
+* Power level of 400 (you can check this value with command `/stats`)
+* $80,000 (you can check this value with command `/bal`)
+* 1 Nether star
+* 1 Conduit
+
 ### Limit increases
 * Auction house auctions allowed: 10
 * Shopchest limit amount: 50
@@ -112,3 +136,5 @@ This is the rank following Traveler
 # FAQ
 ## What is a rank?
 Every player begins at Wanderer rank. You are able to rank up through progressing in the server and reaching various goals. Each rank has a power level (All you McMMO levels added together) as well as a monetary and material cost. When you gain the requirements to reach the next rank, you can use the command `/rankup` to rankup and receive the next rank's perks.
+## How do I rank up?
+After obtaining all the requirements for ranking up, use the command `/rankup`. You can check your current money with the command `/bal` (short for balance). Make sure the item requirements for the rankup are in your inventory. `CAUTION: ranking up will CONSUME the items, so make sure you're okay with losing them before ranking up`
