@@ -163,4 +163,4 @@ Pathfinders have completed the game, and in addition to several once-a-day power
 = References =
 
 * [https://github.com/SettleScape/server/blob/master/plugins/GroupManager/worlds/world/groups.yml Rank perks]
-* Rank requirements
+* [https://github.com/SettleScape/server/blob/master/plugins/Rankup/rankups.yml Rank requirements]
