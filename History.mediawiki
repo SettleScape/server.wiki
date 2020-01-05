@@ -1,0 +1,11 @@
+SettleScape is a fork of Settlers MC, the original version of this server, which began in June 2019, and shut down for good in August 2019.
+
+While SettleScape uses the same world files as Settlers MC, it uses an almost entirely fresh configuration, and it has a different admin and host.
+
+Settlers MC was, itself, a spiritual successor to Silver Skylines (2014), which was in some ways a spiritual successor to Minecrack (2011), which was the first server many of SettleScape's core players ever played on.
+
+Minecrack and Settlers MC both disintegrated over unnecessary drama.  SettleScape hopes to learn from these past servers, and has implemented rules designed to prevent drama from occurring in the first place.
+
+As a point of trivia, SettleScape is the first of these many servers that has not had Tyler in an administrative role.
+
+In September 2019, Atreia, a Bedrock Realm, migrated to SettleScape.
