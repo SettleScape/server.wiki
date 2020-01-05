@@ -13,8 +13,6 @@ Below are the perks of different ranks attainable in <code>SettleScape</code> as
 * [[#what-is-a-rank|What is a rank?]]
 * [[#how-do-i-rank-up|How do I rank up?]]
 
-[https://github.com/SettleScape/server/blob/master/plugins/GroupManager/worlds/world/groups.yml Link to the config file with all of the below permissions]
-
 == Wanderer ==
 
 This is the rank players have when joining the server.
@@ -89,3 +87,6 @@ This is the rank following Traveler
 * Access to <code>/home bed</code> and 2 additional homes in total.
 ** Use the command <code>/sethome putAnyNameHere</code> to set your additional homes. Use the command <code>/home putNameOfHomeToTeleportToHere</code> to teleport to your set home. Use the command `/delhome putNameOfHomeToDe
 
+== See also ==
+
+* [https://github.com/SettleScape/server/blob/master/plugins/GroupManager/worlds/world/groups.yml Link to the config file for rank perks]
