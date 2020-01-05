@@ -1,0 +1,18 @@
+= Development =
+
+SettleScape is a Java-edition Minecraft server running a custom configuration.  This configuration can be found on [
+https://github.com/SettleScape/server GitHub], where you may can [https://github.com/SettleScape/server/issues file bug reports], make suggestions, and even [https://github.com/SettleScape/server/pulls make pull requests] for new code.
+
+= Community =
+
+SettleScape has its own [https://discord.gg/VFs4QJj Discord server].  You are highly encouraged to join, and virtually every person on the server is on the Discord.
+
+You can find some very handy info in the #about channel;  and admins post updates about the server in the #news channel.
+
+= Upkeep =
+
+SettleScape is hosted on a bare Linux server by [https://www.meloncube.net Meloncube], and maintained solely by its admins.
+It costs $12/mo to keep the server online.  As this is a small, private server, all players are encouraged to pitch in and not leech off the system.
+
+* [https://Patreon.com/settlescape Patreon]
+* [https://PayPal.me/MilesBHuff PayPal]
