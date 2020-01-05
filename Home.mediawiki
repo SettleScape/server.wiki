@@ -16,3 +16,9 @@
 = Gameworld =
 
 * [[Welcome]]
+
+; Towns
+
+* [[Delta]]
+* [[Ugab]]
+* [[Adidas]]
