@@ -1,0 +1,35 @@
+SettleScape makes use of several plugins to enhance your Minecraft experience. 
+
+This article gives a high-level overview of what you can do on this server.
+
+= Ranks =
+
+SettleScape has [[ranks]].  You will have started out as a [[Ranks#Wanderer|Wanderer]].  A main goal of this server is to increase your rank, as doing so comes with many perks.
+
+For more information about ranks, type <code>/ranks</code> or check out the [[Ranks|article about them]] here on the wiki.
+
+= Skills =
+
+You have a number of [[mcMMO|skills]] that you will level up as you play the game, and this will provide you with special perks.
+
+Certain total levels (aka, "power level") are requirements for ranking up.
+
+You can check your current stats with <code>/stats</code>.
+
+= Jobs =
+
+This server has a [[Jobs]]-based economy.  In SettleScape, every player has one "Job", which can be changed at any time using <code>/jobs leaveall</code> and <code>/jobs join [job]</code>. You can see a list of all jobs with <code>/jobs list</code>.  You earn money by performing tasks associated with your job.
+
+= Economy =
+
+SettleScape has a proper economy.  Players can [[Trade+|trade]] with each other using <code>/trade</code>, buy and sell items on the [[Auction House|global market]] with <code>/ah</code>, and set up [[ShopChest|shops]] in their own towns with <code>/shopchest</code>.
+
+You can see how much money you have by typing <code>/bal</code>.
+
+= Towns =
+
+SettleScape is a [[Towny]] server.  That means that it is centered around player-owned-towns.  Towns provide many benefits, such as protecting your builds from griefing and preventing common mobs from spawning.  You can found your own town once you reach the [[Ranks#Settler|Settler]] rank.
+
+= Locks =
+
+You have the ability to [[LWC|lock]] almost any container or door in the game with <code>/lock</code>. Chests, doors, and certain other things are locked by default. You can unlock things with <code>/unlock</code>.  Use <code>/cmodify PLAYER</code> to grant another player access to a locked item.
