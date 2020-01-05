@@ -1,3 +1,7 @@
+Type <code>/rules</code> into chat for a list of the server's rules.
+
+Violations of these rules will be dealt with at the whims of the server's mods and admins.
+
 = Conduct =
 
 # Avoid drama;  do not escalate.
