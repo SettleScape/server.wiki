@@ -19,6 +19,6 @@
 
 ; Towns
 
+* [[Adidas]]
 * [[Delta]]
 * [[Ugab]]
-* [[Adidas]]
