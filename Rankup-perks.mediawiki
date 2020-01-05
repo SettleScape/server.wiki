@@ -1,0 +1,87 @@
+Below are the perks of different ranks attainable in <code>SettleScape</code> as well as the rankup requirements. Ranking up must be done in order (you cannot go from Wanderer to Explorer for example).
+
+== Ranks ==
+
+# [[#Wanderer|Wanderer]] (starting rank)
+# [[#Traveler|Traveler]] (2nd rank)
+# [[#Settler|Settler]] (3rd rank)
+# [[#Explorer|Explorer]] (4th rank)
+# [[#Pathfinder|Pathfinder]] (final rank)
+
+== Frequently Asked Questions ==
+
+* [[#what-is-a-rank|What is a rank?]]
+* [[#how-do-i-rank-up|How do I rank up?]]
+
+Link to the config file with all of the below permissions: https://github.com/SettleScape/server/blob/master/plugins/GroupManager/worlds/world/groups.yml *** # Ranks ## Wanderer This is the rank players have when joining the server.
+
+=== Limit increases ===
+
+* Auction house auctions allowed: 2
+* Shopchest limit amount: 10
+* Maximum jobs: 1
+* Access to <code>/home bed</code> which teleports player to their respawn bed. No other homes are available at this rank.
+
+=== Restrictions/Permissions ===
+
+* Allowed to be a resident of a town*
+* Allowed to create a town*
+
+*These permissions are possibly unintended as the config isn’t working properly.
+
+== Traveller ==
+
+This is the rank following Wanderer
+
+=== Rankup requirements ===
+
+* Power level of 50 (you can check this value with command <code>/stats</code>)
+* $10,000 (you can check this value with command <code>/bal</code>)
+* 5 diamonds
+* 5 obsidian blocks
+
+=== Limit increases ===
+
+* Auction house auctions allowed: 4
+* Shopchest limit amount: 20
+* Maximum jobs: 1 (same as previous rank)
+* Access to <code>/home bed</code> and 1 additional home in total.
+** Use the command <code>/sethome putAnyNameHere</code> to set your additional home. Use the command <code>/home putNameOfHomeToTeleportToHere</code> to teleport to your set home. Use the command <code>/delhome putNameOfHomeToDeleteHere</code> to delete a home.
+
+=== Basic quality of life improvements ===
+
+* Access to mobile crafting table with command <code>/wb</code> (short for workbench)
+* Access to clear inventory command (TODO: get command)
+* Able to edit signs (TODO: get command)
+* craftbook.mech.ammeter.use (TODO: clarification)
+* craftbook.mech.lightstone.use (TODO: clarification)
+* craftbook.mech.paintingswitch.use (TODO: clarification)
+
+=== Access to advanced chat features (TODO: clarifications?) ===
+
+* Access to chat color
+* Access to chat format
+* Access to chat magic
+* Access to chat urls
+* Access to craftbook pay
+* Access to craftbook pay use
+
+== Settler ==
+
+This is the rank following Traveler
+
+=== Rankup requirements ===
+
+* Power level of 100 (you can check this value with command <code>/stats</code>)
+* $20,000 (you can check this value with command <code>/bal</code>)
+* 5 Ghast tears
+* 5 Ender eyes
+
+=== Limit increases ===
+
+* Auction house auctions allowed: 6
+* Shopchest limit amount: 30
+* Maximum jobs: 2
+* Access to <code>/home bed</code> and 2 additional homes in total.
+** Use the command <code>/sethome putAnyNameHere</code> to set your additional homes. Use the command <code>/home putNameOfHomeToTeleportToHere</code> to teleport to your set home. Use the command `/delhome putNameOfHomeToDe
+
