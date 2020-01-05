@@ -1,7 +1,7 @@
 # Perks of the Rankup mod
 ### Below are the perks of different ranks attainable in `SettleScape` as well as the rankup requirements. Ranking up must be done in order (you cannot go from Wanderer to Explorer for example)
 
-Index
+# Index
 ## Ranks
 1. [Wanderer](#Wanderer) (starting rank)
 2. [Traveler](#Traveler) (2nd rank)
