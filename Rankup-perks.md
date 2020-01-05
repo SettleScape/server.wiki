@@ -1,210 +1,114 @@
 # Perks of the Rankup mod
 ### Below are the perks of different ranks attainable in `SettleScape` as well as the rankup requirements. Ranking up must be done in order (you cannot go from Wanderer to Explorer for example)
 
+Index
 ## Ranks
-1. Wanderer (starting rank)
-2. Traveler
-3. Settler
-4. Explorer
-5. Pathfinder
+1. [Wanderer](#Wanderer) (starting rank)
+2. [Traveler](#Traveler) (2nd rank)
+3. [Settler](#Settler) (3rd rank)
+4. [Explorer](#Explorer) (4th rank)
+5. [Pathfinder](#Pathfinder) (final rank)
+## Frequently Asked Questions
+* [What is a rank?](#what-is-a-rank)
+
+## Wanderer
+This is the rank players have when joining the server.
+
+### Limit increases
+* Auction house auctions allowed: 2
+* Shopchest limit amount: 10
+* Maximum jobs: 1
+* Access to `/home bed` which teleports player to their respawn bed. No other homes are available at this rank.
+
+### Restrictions/Permissions
+* Allowed to be a resident of a town*
+* Allowed to create a town*
+*These permissions are possibly unintended as the config isn't working properly.
 
 
-Everything below this line is under construction
-***
-# Group inheritance
-#
-# Any inherited groups prefixed with a g: are global groups
-# and are inherited from the GlobalGroups.yml.
-#
-# Groups without the g: prefix are groups local to this world
-# and are defined in the this groups.yml file.
-#
-# Local group inheritances define your promotion tree when using 'manpromote/mandemote'
+## Traveller
+This is the rank following Wanderer
 
-groups:
+### Rankup requirements
+(TODO)
 
-  #-----------------------------------------------------------------------------
-  Wanderer:
-    default: true
-    info:
-      build: true
-      prefix: '&8Wanderer&r '
-    inheritance:
-    - g:Player
-    permissions:
+### Limit increases
+* Auction house auctions allowed: 4
+* Shopchest limit amount: 20
+* Maximum jobs: 1 (same as previous rank)
+* Access to `/home bed` and 1 additional home in total. 
+    * Use the command `/sethome putAnyNameHere` to set your additional home. Use the command `/home putNameOfHomeToTeleportToHere` to teleport to your set home. Use the command `/delhome putNameOfHomeToDeleteHere` to delete a home.
 
-    # Limit increases
-    - auctionhouse.auctions.2
-    - shopchest.limit.10
-    - jobs.max.1
-    - essentials.sethome.multiple.zero ## Can still `/home bed`
+### Basic quality of life improvements
+* Access to mobile crafting table with command `/wb` (short for workbench)
+* Access to clear inventory command (TODO: get command)
+* Able to edit signs (TODO: get command)
+* craftbook.mech.ammeter.use (TODO: clarification)
+* craftbook.mech.lightstone.use (TODO: clarification)
+* craftbook.mech.paintingswitch.use (TODO: clarification)
 
-    # Restrictions (relative to g:Player)
-    - -towny.town.resident
-    - -towny.command.town.new
-    - -towny.command.nation.new
+### Access to advanced chat features (unlikely to be a spammer) (TODO: clarifications?)
+* Access to chat color
+* Access to chat format
+* Access to chat magic
+* Access to chat urls
+* Access to craftbook pay
+* Access to craftbook pay use
 
-    - -essentials.delhome
-    - -essentials.sethome
-    - -essentials.sethome.multiple
 
-    - -essentials.chat.color
-    - -essentials.chat.format
-    - -essentials.chat.magic
-    - -essentials.chat.url
-    - -essentials.msg.color
-    - -essentials.msg.format
-    - -essentials.msg.magic
-    - -essentials.msg.url
-    - -townychat.chat.color
-    - -townychat.chat.format.*
+## Settler
+This is the rank following Traveler
 
-    - -essentials.hat
-    - -essentials.nick
-    - -essentials.nick.color
-    - -essentials.nick.format
-    - -essentials.nick.magic
+### Rankup requirements
+(TODO)
 
-    - -editablesign.colorsign
-    - -editablesign.edit
-    - -essentials.workbench
-    - -essentials.kit
-    - -essentials.clearinventory
-    - -craftbook.mech.ammeter.use
-    - -craftbook.mech.lightstone.use
-    - -craftbook.mech.paintingswitch.use
-    - -craftbook.mech.pay
-    - -craftbook.mech.pay.use
+### Limit increases
+* Auction house auctions allowed: 6
+* Shopchest limit amount: 30
+* Maximum jobs: 2
+* Access to `/home bed` and 2 additional homes in total. 
+    * Use the command `/sethome putAnyNameHere` to set your additional homes. Use the command `/home putNameOfHomeToTeleportToHere` to teleport to your set home. Use the command `/delhome putNameOfHomeToDeleteHere` to delete a home.
 
-  #-----------------------------------------------------------------------------
-  Traveller:
-    default: false
-    info:
-      build: true
-      prefix: '&aTraveller&r '
-    inheritance:
-    - Wanderer
-    permissions:
+### Cosmetics
+* Cosmetic hat
+* Cosmetic nickname color
+* Cosmetic nickname format
+* Cosmetic nickname magic
 
-    # Limit increases
-    - -auctionhouse.auctions.2
-    - auctionhouse.auctions.4
-    - -shopchest.limit.10
-    - shopchest.limit.20
-    - -essentials.sethome.multiple.zero
-    - essentials.sethome.multiple.one
+### Misc
+* Abilitiy to place lava
 
-    # Basic quality of life improvements
-    - +essentials.workbench
-    - +essentials.clearinventory
-    - +editablesign.edit
-    - +craftbook.mech.ammeter.use
-    - +craftbook.mech.lightstone.use
-    - +craftbook.mech.paintingswitch.use
 
-    # Access to advanced chat features (unlikely to be a spammer)
-    - +essentials.chat.color
-    - +essentials.chat.format
-    - +essentials.chat.magic
-    - +essentials.chat.url
-    - +essentials.msg.color
-    - +essentials.msg.format
-    - +essentials.msg.magic
-    - +essentials.msg.url
-    - +townychat.chat.color
-    - +townychat.chat.format.*
-    - +craftbook.mech.pay
-    - +craftbook.mech.pay.use
+## Explorer
 
-    # Misc
-    - +towny.town.resident
-    - +essentials.sethome
+### Limit increases
+* Auction house auctions allowed: 8
+* Shopchest limit amount: 40
+* Maximum jobs: 2 (same as previous rank)
+* Access to `/home bed` and 3 additional homes in total. 
+    * Use the command `/sethome putAnyNameHere` to set your additional homes. Use the command `/home putNameOfHomeToTeleportToHere` to teleport to your set home. Use the command `/delhome putNameOfHomeToDeleteHere` to delete a home.
 
-  #-----------------------------------------------------------------------------
-  Settler:
-    default: false
-    inheritance:
-    - Traveller
-    info:
-      build: true
-      prefix: '&9Settler&r '
-    permissions:
+### New abilities
+* Ability to use the `/back` command to teleport back to the place the teleported from. (Example: after using `/home yourHome` to return home during an adventure, you can use `/back` to teleport back to your adventure)
+* Ability to use the `/ec` command to open your ender chest at any time
 
-    # Limit increases
-    - -auctionhouse.auctions.4
-    - auctionhouse.auctions.6
-    - -shopchest.limit.20
-    - shopchest.limit.30
-    - -jobs.max.1
-    - jobs.max.2
-    - -essentials.sethome.multiple.one
-    - essentials.sethome.multiple.two
+## Pathfinder
+### Limit increases
+* Auction house auctions allowed: 10
+* Shopchest limit amount: 50
+* Maximum jobs: 3
+* Access to `/home bed` and 4 additional homes in total. 
+    * Use the command `/sethome putAnyNameHere` to set your additional homes. Use the command `/home putNameOfHomeToTeleportToHere` to teleport to your set home. Use the command `/delhome putNameOfHomeToDeleteHere` to delete a home.
 
-    # Abilitiy to place lava etc (unlikely to be a griefer)
-    - essentials.protect.exemptbreak
-    - essentials.protect.exemptplacement
-    - essentials.protect.exemptusage
+### New abilities
+* 50% of obtaining a mob spawner when breaking it
 
-    # Cosmetics
-    - +essentials.hat
-    - +essentials.nick
-    - +essentials.nick.color
-    - +essentials.nick.format
-    - +essentials.nick.magic
+### Superpowers
+* Ability to extinguise yourself if on fire by using command `/ext` at any time
+* Ability to refill your hunger meeter by using command `/feed` once every 3 minutes. Shares a cooldown timer with the heal superpower.
+* Ability to refill your healthbar by using command `/heal` once every 3 minutes. Shares a cooldown timer with the feed superpower.
 
-    # Misc
-    - +towny.command.town.new
-    - +essentials.kit
-    - +essentials.delhome
-    - +essentials.sethome.multiple
 
-  #-----------------------------------------------------------------------------
-  Explorer:
-    default: false
-    info:
-      build: true
-      prefix: '&dExplorer&r '
-    inheritance:
-    - Settler
-    permissions:
-
-    # Limit increases
-    - -auctionhouse.auctions.6
-    - auctionhouse.auctions.8
-    - -shopchest.limit.30
-    - shopchest.limit.40
-    - -essentials.sethome.multiple.two
-    - essentials.sethome.multiple.three
-
-    # New abilities
-    - +towny.command.nation.new
-    - essentials.back
-    - essentials.enderchest
-
-  #-----------------------------------------------------------------------------
-  Pathfinder:
-    default: false
-    info:
-      build: true
-      prefix: '&6Pathfinder&r '
-    inheritance:
-    - Explorer
-    permissions:
-
-    # Limit increases
-    - -auctionhouse.auctions.8
-    - auctionhouse.auctions.10
-    - -shopchest.limit.40
-    - shopchest.limit.50
-    - -jobs.max.2
-    - jobs.max.3
-    - -essentials.sethome.multiple.three
-    - essentials.sethome.multiple.four
-
-    # New abilities
-    - mineablespawners.break
-
-    # Superpowers
-    - essentials.ext
-    - essentials.feed
-    - essentials.heal
+# FAQ
+## What is a rank?
+Every player begins at Wanderer rank. You are able to rank up through progressing in the server and reaching various goals. Each rank has a power level (All you McMMO levels added together) as well as a monetary and material cost. When you gain the requirements to reach the next rank, you can use the command `/rankup` to rankup and receive the next rank's perks.
