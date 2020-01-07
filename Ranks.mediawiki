@@ -4,7 +4,7 @@ Players in [[SettleScape]] have one of five primary ranks, each with certain req
 
 ; What is a rank?
 
-: Every player begins at [[#Wanderer|Wanderer]] rank. You are able to rank up by progressing in the server and reaching various goals. Each rank has a [[mcMMO#Power level|Power level]] as well as a monetary and material cost.
+: Every player begins at [[Ranks#Wanderer|Wanderer]] rank. You are able to rank up by progressing in the server and reaching various goals. Each rank has a [[mcMMO#Power level|Power level]] as well as a monetary and material cost.
 
 ; How do I rank up?
 
