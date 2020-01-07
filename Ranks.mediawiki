@@ -150,11 +150,11 @@ Pathfinders have completed the game, and in addition to several once-a-day power
 
 ; Commands
 
-* Ability to extinguish yourself if on fire: <code>/ext</code>
+* Ability to extinguish yourself if on fire: <code>/ext</code> †
 * Ability to refill your hunger meter: <code>/feed</code> †
 * Ability to refill your healthbar: <code>/heal</code> †
 
-† Once every 3 minutes.  Shared cooldown.
+† Once a day in-game (20 minutes)
 
 ; Abilities
 
