@@ -8,6 +8,7 @@
 = Concepts =
 
 * [[Auction House]]
+* [[Chat]]
 * [[Jobs]]
 * [[LWC]]
 * [[mcMMO]]
