@@ -13,6 +13,7 @@
 * [[LWC]]
 * [[mcMMO]]
 * [[Ranks]]
+* [[Trade]]
 
 = Gameworld =
 
@@ -22,4 +23,10 @@
 
 * [[Adidas]]
 * [[Delta]]
+* [[Tarn]]
 * [[Ugab]]
+
+; Ex-Towns
+
+* [[Eventide]]
+* [[Hawthorne]]
