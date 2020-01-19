@@ -11,6 +11,7 @@ Delta is located almost directly south of [[Spawn]] (lying only slightly east), 
 The White River cuts Delta into three parts:  Delta west of the river, Delta on the river, and Delta east of the river.  
 East Delta lies mostly inside of a single Beach biome; West Delta lies primarily in a Tall Birch Hills biome; and Central Delta is split between Beach in the North, and Tall Birth Forest in the South.
 West Delta is divided into Uptown, which is inside the walls;  and Weston, which is outside the walls.  East Delta is larger, and is divided into an unnamed district inside the walls, and Easton outside the walls.  Central Delta is home to Downtown in the North, Midtown in the South, and an unnamed district in the Southwest.
+Additionally, the entire area inside the walls can be referred-to as "Oldtown".  Most of Oldtown was zoned very ad-hoc, and consists of a mixture of residential, commercial, and touristy structures.  In contrast, most of Weston is zoned for mixed residential/commercial, and Easton varies between residential and industrial in vertical strips.
 
 = Industry =
 TODO
