@@ -18,6 +18,7 @@
 = Gameworld =
 
 * [[Welcome]]
+* [[Spawn]]
 
 ; Towns
 
