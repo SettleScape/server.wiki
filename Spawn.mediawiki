@@ -10,3 +10,6 @@ Regardless, there ''are'' beds for sleeping, community chests and Enderchests, a
 The stained glass at Spawn is composed of 4 colors: lime, light blue, magenta, and orange.  These colors (plus the light gray of the iron blocks) correspond to the colors of the server [[ranks]], in order.  Each of the four hues is 90° apart, making them all equidistant from their neighboring hues on a color cylinder.  Additionally, the diagonal in which each color lies was chosen in rough accordance with the four corners of a circle in conventional Ceremonial Magick, wherein Earth is green and North, Water is blue and West, Air is yellow and East, and Fire is red and South.  Averaging yellow and red yields orange for the Southeast;  averaging red and blue yields magenta for the Southwest;  averaging blue and green yields cyan for the Northwest (represented by Light Blue);  and averaging green and yellow yields yellow-green for the Northeast (represented by Lime).  Accordingly, each non-Wanderer rank is associated not only with a specific color, but also with a direction and two classical elements.  Wanderer has only one element, Spirit.
 
 Some significance is placed in which cardinal direction a player first chooses to travel.
+
+= See also =
+* [[Welcome]]
