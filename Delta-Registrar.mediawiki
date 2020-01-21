@@ -17,4 +17,4 @@ This page keeps track of various variables and such for the city of [[Delta]].
 
 ; Current
 : 1. ZerkBagu (Plots: 1)
-; 2. HK_Freak_105 (Plots: 1)
+: 2. HK_Freak_105 (Plots: 1)
