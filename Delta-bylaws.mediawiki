@@ -22,9 +22,11 @@ We could also just increase the percentage liquidity tax to cover expenses, but 
 
 Another option, is to divide the town upkeep by the number of privately-owned plots, and use that number for a lump-sum plot tax.  This ensures the bills are paid, and it doesn't have the main disadvantage of the lump-sum liquidity tax.  It incentivizes people to own less land and to do as much as they can in as little space as possible.  This ultimately means less plots need to be bought for the town.  Additionally, if someone is unable to pay their plot tax, they are automatically evicted from their land so that someone else may move in.  This all seems good.  Performing taxes in this way is functionally [https://en.wikipedia.org/wiki/Georgism Georgist], albeit not necessarily ideologically so.
 
+This works well, but can yield a fractional value.  Towny taxes have to be whole numbers, so we need to round.  We could round down and allow the liquidity tax and pre-existing town bank to pick up the slack, but the safer option is to just always round up.
+
 == Plot types ==
 
-Okay, so we set the liquidity tax is set to <code>1%</code>, and the plot-tax to <code>(town_plots * plot_upkeep) / private_plots</code>.  Problem solved, right?
+Okay, so we set the liquidity tax to <code>1%</code> and the plot tax to <code>ceil(town_plots * plot_upkeep) / private_plots</code>.  Problem solved, right?
 
 Well, almost.  [[Towny]] makes us set three different kinds of plot taxes:  normal, shop, and embassy.  The latter two refer to plots that have been set to <code>shop</code> or <code>embassy</code> with the <code>/plot set TYPE</code> command.
 
