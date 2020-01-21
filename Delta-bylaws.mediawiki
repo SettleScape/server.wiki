@@ -55,7 +55,7 @@ The base price for any plot should be what the town spent to buy it in the first
 
 Embassy plots should be <code>2x</code> that, in order to cover the revenue we lose by their not paying the liquidity tax that residents pay, and due to the fact that they don't typically help the town economy.
 
-Waterfront property, though somewhat common in Delta due to its being a coastal city at the mouth of a river, is still rarer than inland property, and comes with the convenience of boats.  As such, waterfront property should have a value <code>2x</code> normal.
+Waterfront property, though somewhat common in Delta due to its being a coastal city at the mouth of a river, is still rarer than inland property, and comes with the convenience of boats and good views.  As such, waterfront property should have a value <code>2x</code> normal.
 
 Private property that lies directly against the wall is somewhat crowded, and accordingly should be worth <code>0.75x</code> normal, unless very close to a gate (with "closeness" being based on how long it takes to reach the gate from the front door of the establishment via the road network, rather than physical distance).
 
