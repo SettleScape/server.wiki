@@ -21,4 +21,4 @@ This page keeps track of various variables and such for the city of [[Delta]].
 
 = See also =
 * [[Delta]]
-* [[Delta Bylaws]]
+* [[Delta bylaws]]
