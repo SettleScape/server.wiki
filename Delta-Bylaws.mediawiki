@@ -52,3 +52,4 @@ Having an embassy tax at all discourages people from other towns from building i
 = See also =
 
 * [[Delta]]
+* [[Delta registrar]]
