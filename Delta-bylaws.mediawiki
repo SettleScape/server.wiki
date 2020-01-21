@@ -40,7 +40,7 @@ So, the question becomes:  Should <code>shop</code> and <code>embassy</code> plo
 
 If we set the <code>shop</code> plot tax higher than the default plot tax, then we will discourage the creation of shops, which is something we don't want to do.
 
-Likewise, if we set the <code>shop</code> plot tax lower than the default tax, then people will be incentivized to declare *every* plot they own to be a <code>shop</code> plot, regardless of whether it will be used like one.
+However, if we set the <code>shop</code> plot tax lower than the default tax, then people will be incentivized to declare *every* plot they own to be a <code>shop</code> plot, regardless of whether it will be used like one.
 
 Given these two scenarios, the only option is to set the <code>shop</code> plot tax to be the same as the normal plot tax.
 
