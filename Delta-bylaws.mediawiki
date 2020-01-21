@@ -44,7 +44,7 @@ Having an embassy tax at all discourages people from other towns from building i
 
 == Formulae ==
 
-* Liquidity tax: 1%
+* Liquidity tax: <code>1%</code>
 * Plot tax: <code>ceil(town_plots * plot_upkeep) / private_plots</code>
 * <code>shop</code> plot tax: (same as normal plot tax)
 * <code>embassy</code> plot tax: (same as normal plot tax)
