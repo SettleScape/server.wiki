@@ -2,7 +2,16 @@ This page documents the policies, bylaws, etc of [[Delta]].
 
 = Governance =
 
-The town is currently a [https://en.wikipedia.org/wiki/Directorial_system directorate] of its two founders, who reign as dictators-for-life.  There is no system of succession currently established.  MilesBHuff, as the town's "Mayor", serves as the [https://en.wikipedia.org/wiki/Primus_inter_pares First Among Equals], and is responsible for most of the town's commandline duties.
+The town is currently a [https://en.wikipedia.org/wiki/Directorial_system directorate] of its two founders, who reign as dictators-for-life, and who are colloquially titled "co-consuls".  There is no system of succession currently established.  MilesBHuff, as the town's "Mayor", serves as the [https://en.wikipedia.org/wiki/Primus_inter_pares First Among Equals], and is responsible for most of the town's commandline duties.
+
+Each co-consul may do as he likes in the town, except for that which reason disallows and that which is detailed here.  When there is a dispute, it generally requires a unanimous decision to resolve.
+
+== Explicit rights and obligations ==
+
+New NPCs, new roads, and unnamed natural formations may be named at whim without consulting the other consul.  If one consul disagrees with the naming decision, they can bring it up with the other.
+
+Any time a consul changes a build that the other or both were primarily responsible for, the other consul must be notified before, during, or very shortly after the change has taken place.
+If said change is an overhaul, then the other consul must be notified prior to making the change, and the change must wait until the other consul can play an active part in the overhaul's design process, unless the other consul waives this right.
 
 = Tax code =
 
