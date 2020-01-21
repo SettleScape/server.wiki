@@ -63,7 +63,9 @@ Embassy plots should be <code>2x</code> that, in order to cover the revenue we l
 
 Waterfront property, though somewhat common in Delta due to its being a coastal city at the mouth of a river, is still rarer than inland property, and comes with the convenience of boats and good views.  As such, waterfront property should have a value <code>2x</code> normal.
 
-Private property that lies directly against the wall is somewhat crowded, and accordingly should be worth <code>0.75x</code> normal, unless very close to a gate (with "closeness" being based on how long it takes to reach the gate from the front door of the establishment via the road network, rather than physical distance).
+Cramped property (property that has no buffer between it and pre-existing buildings) has lees room for construction, and so is worth <code>0.5x</code> normal.
+
+Property in Oldtown has the best access to town amenities, and is fully protected by the wall.  These plots are also very limited.  As such, property in Oldtown should be worth <code>2x</code> the default price.
 
 = See also =
 
