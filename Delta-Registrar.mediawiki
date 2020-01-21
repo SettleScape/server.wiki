@@ -13,7 +13,7 @@ This page keeps track of various variables and such for the city of [[Delta]].
 : 3. Elmusic0
 : 4. LordCidre
 
-== Embassies = =
+== Embassies ==
 
 ; Current
 : 1. ZerkBagu (Plots: 1)
