@@ -20,7 +20,7 @@ Plot taxes should be at least <code>$1</code>, in order to cover the cost of the
 
 The cost of public plots should obviously be spread evenly among the citizenry.
 
-We could simply take the town's daily upkeep and divide it by the number of citizens, and then set a lump-sum liquidity tax,  This would guarantee that the bills are paid, but it has the downside of kicking bankrupt town members.
+We could simply take the town's daily upkeep and divide it by the number of citizens, and then set a lump-sum liquidity tax,  This would guarantee that the bills are paid, but it has the downside of kicking bankrupt town members, when we would instead prefer to keep them, and allow them to buy another plot once they are again solvent.
 
 We could also just increase the percentage liquidity tax to cover expenses, but the problem there is we would have no idea how much money we'd be making, since liquidity can vary dramatically from day-to-day, and there are ways to completely avoid a liquidity tax by offshoring your assets.  The lack of penalties for inability to pay just increase the risk of this.
 
