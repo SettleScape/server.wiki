@@ -24,4 +24,5 @@ TODO
 TODO
 
 = See also =
-* [[Delta Bylaws]]
+* [[Delta bylaws]]
+* [[Delta registrar]]
