@@ -12,7 +12,7 @@ The options for this are a liquidity tax (or "[Demurrage (currency) demurrage ch
 
 == Types and floors ==
 
-Citizens are removed from town if they fail to pay the liquidity tax, so we should set that to a percentage so that no-one will ever be kicked due to inability to pay.  Even if we decide not to use a liquidity tax, we should never let this be <code>0%</code>, since we'd be missing out on a major source of revenue that would have very little impact on the citizenry.  Additionally, liquidity taxes are known to increase monetary velocity and encourage investment.  So, the floor for the liquidity tax must be <code>1%</code>.
+Citizens are removed from town if they fail to pay the liquidity tax, so we should set that to a percentage so that no-one will ever be kicked due to inability to pay.  Even if we decide not to use a liquidity tax, we should never let this be <code>0%</code>, since we'd be missing out on a major source of revenue that would have very little impact on the citizenry.  Additionally, liquidity taxes are known to increase monetary velocity and encourage investment.  And if we can fund our upkeep with other taxes, then we can use the money from the liquidity tax to expand.  So, the floor for the liquidity tax must be <code>1%</code>.
 
 Plot taxes should be at least <code>$1</code>, in order to cover the cost of their upkeep.  This works well for privately-owned plots, but publicly-owned plots cannot benefit from a plot-tax, and must instead come out of the town bank.
 
