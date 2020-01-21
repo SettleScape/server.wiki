@@ -8,7 +8,7 @@ The town is currently a [https://en.wikipedia.org/wiki/Directorial_system direct
 
 Delta needs to earn enough in tax to pay for the daily upkeep of its plots.
 
-The options for this are a liquidity tax (or "demurrage charge"), which can be a percent or a lump-sum, and a plot tax.
+The options for this are a liquidity tax (or "[Demurrage (currency) demurrage charge]"), which can be a percent or a lump-sum, and a plot tax.
 
 == Types and floors ==
 
