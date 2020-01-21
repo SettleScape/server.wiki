@@ -13,6 +13,7 @@
 * [[LWC]]
 * [[mcMMO]]
 * [[Ranks]]
+* [[Towns]]
 * [[Trade]]
 
 = Gameworld =
