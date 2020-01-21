@@ -1,5 +1,9 @@
 This page documents the policies, bylaws, etc of [[Delta]].
 
+= Governance =
+
+The town is currently a [directorate https://en.wikipedia.org/wiki/Directorial_system] of its two founders who reign as dictators-for-life.  There is no system of succession currently established.  MilesBHuff serves as the [First Among Equals https://en.wikipedia.org/wiki/Primus_inter_pares], being the one who performs most of the town's commandline duties.
+
 = Tax code =
 
 Delta needs to earn enough in tax to pay for the daily upkeep of its plots.
