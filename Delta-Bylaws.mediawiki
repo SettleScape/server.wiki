@@ -48,3 +48,7 @@ Having an embassy tax at all discourages people from other towns from building i
 * Plot tax: `ceil(town_plots * plot_upkeep) / private_plots`
 * `shop` plot tax: (same as normal plot tax)
 * `embassy` plot tax: (same as normal plot tax)
+
+= See also =
+
+* [[Delta]]
