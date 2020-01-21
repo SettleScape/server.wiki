@@ -22,12 +22,13 @@
 
 ; Towns
 
-* [[Adidas]]
 * [[Delta]]
+* [[Mithrandir]]
 * [[Tarn]]
 * [[Ugab]]
 
 ; Ex-Towns
 
+* [[Adidas]]
 * [[Eventide]]
 * [[Hawthorne]]
