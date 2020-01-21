@@ -2,6 +2,9 @@ This page keeps track of various variables and such for the city of [[Delta]].
 
 = Census =
 
+* Last updated: 2020-01-21
+* Total plots: 370
+
 == Residents ==
 
 ; Current
@@ -18,6 +21,11 @@ This page keeps track of various variables and such for the city of [[Delta]].
 ; Current
 : 1. ZerkBagu (Plots: 1)
 : 2. HK_Freak_105 (Plots: 1)
+
+= Taxes =
+
+* Liquidity: <code>1%</code>
+* Plot: <code>$29</code>
 
 = See also =
 * [[Delta]]
