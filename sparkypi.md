@@ -1,0 +1,1 @@
+Sparky is a friend of [[AtomicLemons]] and founded the town of [[Eventide]], the [[Temple of Shovel]], and the religion of [[Toolism]].  He had to take a break from the server coincidentally at the same time as the Settlers MC drama, but he was not at all involved in that drama.  He may still return to the server
