@@ -1,0 +1,1 @@
+Hoagie Man is a long-time friend of [[MilesBHuff]] and [[AtomicLemons]], and helped with many of the server's design decisions in the early days of [[Settlers MC]].  He has still yet to actually log in to the server, though.  He was Head Moderator in Settlers MC, but holds no rank in SettleScape, due to his inactivity.
