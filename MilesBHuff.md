@@ -1,0 +1,1 @@
+Miles (currently "Swenthorian") is the first and current admin and owner of [[SettleScape]].  In [[Settlers MC]], he was the assistant admin.  He has been on SettleScape since the beginning of Settlers MC, and co-founded the town of [[Delta]] with [[Middie321]].
