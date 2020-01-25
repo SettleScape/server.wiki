@@ -1,7 +1,7 @@
 = Overviews =
 
-* [[SettleScape]]
-* [[History]]
+* [[SettleScape#About|About]]
+* [[SettleScape#History|History]]
 * [[Features]]
 * [[Rules]]
 
