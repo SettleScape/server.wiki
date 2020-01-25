@@ -1,0 +1,1 @@
+Vladislavia is the name of the nation [[Adidas]] planned to found.  It was to be Soviet-themed, and was speculated to be comprised of one town per core member of [[Atreia]], all centered in the peninsula north of [[Spawn]].
