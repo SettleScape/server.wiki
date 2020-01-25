@@ -1,0 +1,1 @@
+Lemons was the original founder of [[Settlers MC]].  He also founded [[Silver Skylines]] (2014) and was a higher-up in [[Minecrack]] (2012).  He and [[MilesBHuff]] know each other from high school.
