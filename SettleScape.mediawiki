@@ -1,21 +1,39 @@
-= Development =
+= About =
+
+== Development ==
 
 SettleScape is a Java-edition Minecraft server running a custom configuration.  This configuration can be found on [
 https://github.com/SettleScape/server GitHub], where you may can [https://github.com/SettleScape/server/issues file bug reports], make suggestions, and even [https://github.com/SettleScape/server/pulls make pull requests] for new code.
 
-= Community =
+== Community ==
 
 SettleScape has its own [https://discord.gg/VFs4QJj Discord server].  You are highly encouraged to join, and virtually every person on the server is on the Discord.
 
 You can find some very handy info in the #about channel;  and admins post updates about the server in the #news channel.
 
-= Upkeep =
+== Upkeep ==
 
 SettleScape is hosted on a bare Linux server by [https://www.meloncube.net Meloncube], and maintained solely by its admins.
 It costs $12/mo to keep the server online.  As this is a small, private server, all players are encouraged to pitch in and not leech off the system.
 
 * [https://Patreon.com/settlescape Patreon]
 * [https://PayPal.me/MilesBHuff PayPal]
+
+= History =
+
+SettleScape is a fork of [[Settlers MC]], the original version of this server, which began in June 2019, and shut down for good in August 2019.
+
+While SettleScape uses the same world files as Settlers MC, it uses an almost entirely fresh configuration, and it has a different admin and host.
+
+Settlers MC was, itself, a spiritual successor to Silver Skylines (2014), which was in some ways a spiritual successor to Minecrack (2011), which was the first server many of SettleScape's core players ever played on.
+
+Minecrack and Settlers MC both disintegrated over unnecessary drama. SettleScape hopes to learn from these past servers, and has implemented rules designed to prevent drama from occurring in the first place.
+
+As a point of trivia, SettleScape is the first of these many servers that has not had [[AtomicLemons]] in an administrative role.
+
+In September 2019, Atreia, a Bedrock Realm, migrated to SettleScape, and founded the town of [[Adidas]].
+
+In January 2020, the server experienced a growth spurt, with several new players joining the server, and some even founding towns.
 
 = See also =
 
