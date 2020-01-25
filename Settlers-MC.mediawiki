@@ -20,7 +20,7 @@ There were a number of issues with the early-mid server, most of which revolved 
 
 The server was always intended as a server for friends, although Lemons was not opposed to one-day going public.  Using a temporary invite-only model, the server gradually expanded.  Miles invited [[ZerkBagu]] and [[HowdeyFlowey]];  Lemons invited [[Guildmate]] and [[sparkypi]];  Middie invited [[Elmusic0]];  Bagu invited [[Ech0robot]].
 
-Lemons worked hard to fix issues with and improve the server, implementing the entire `/help` page in a GUI and creating the Chef [[Jobs|job]].
+Lemons worked hard to fix issues with and improve the server, implementing the entire `/help` page in a GUI and creating the Chef [[Jobs|job]].  He also paid for server upkeep by himself and refused to ask for donations;  although Miles still managed to donate half of the upkeep for July.
 
 A number of towns were founded during this period:  [[Hawthorne]], [[Ugab]], and [[Eventide]].
 
