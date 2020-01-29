@@ -13,6 +13,10 @@ New NPCs, new roads, and unnamed natural formations may be named at whim without
 Any time a consul changes a build that the other or both were primarily responsible for, the other consul must be notified before, during, or very shortly after the change has taken place.
 If said change is an overhaul, then the other consul must be notified prior to making the change, and the change must wait until the other consul can play an active part in the overhaul's design process, unless the other consul waives this right.
 
+== Homeowner's Association ==
+
+Town members who own land within the town may request changes to a building in the town, so long as a supermajority (2/3) of town members want the change.  Miles and Middie may veto any decisions of the HA, and they may additionally impose HA sanctions unilaterally, except in ways that would violate their co-consul relationship as defined in the town's general constitution.
+
 = Tax code =
 
 Delta needs to earn enough in tax to pay for the daily upkeep of its plots.
