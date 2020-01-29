@@ -98,8 +98,8 @@ Settlers have conquered the Nether, and accordingly have been afforded the abili
 
 * Can create custom homes with <code>/sethome WHATEVER</code>.
 * Can delete homes with <code>/delhome WHATEVER</code>.
-* Can set a cosmetic hat with <code>/hat</code>.
-* Can set a custom nickname with <code>/nick</code>.
+* Can wear any block as a hat by holding the block and typing <code>/hat</code>.
+* Can set a custom nickname with <code>/nick NICKNAME</code>.
 
 == Explorer ==
 
