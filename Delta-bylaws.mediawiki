@@ -59,7 +59,7 @@ Given these two scenarios, the only option is to set the <code>shop</code> plot 
 
 === Embassies ===
 
-Having an embassy tax at all discourages people from other towns from building in Delta, which is something we don't want.  However, not having one would mean that people who want to live in Delta but don't want to pay tax, can be an official resident of some other town, and just live full-time in the embassy they built in Delta, essentially for free.  This incentive exists for as long as the <code>embassy</code> tax is lower than the normal plot tax;  so the best option is to have it be the same as the normal plot tax.
+Having an embassy tax at all discourages people from other towns from building in Delta, which is something we don't want.  However, not having one would mean that people who want to live in Delta but don't want to pay tax, can be townless or in a cheaper town, while still living full-time in their embassy in Delta, essentially for free.  This incentive exists for as long as the <code>embassy</code> tax is lower than the normal plot tax;  so the best option is to have it be the same as the normal plot tax.
 
 == Formulae ==
 
