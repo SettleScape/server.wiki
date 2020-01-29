@@ -58,7 +58,7 @@ This is the second rank.  It builds upon the Wanderer rank, adding simple qualit
 * Can set a home with <code>/sethome</code> and teleport to that home with <code>/home home</code>.
 * Can craft without a crafting table: <code>/wb</code>.
 * Can edit signs: <code>/es</code>.
-* Can wipe their inventory: <code>TODO</code>.
+* Can wipe their inventory: <code>/clear</code>.
 
 ; Abilities
 
