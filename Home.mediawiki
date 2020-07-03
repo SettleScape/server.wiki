@@ -10,7 +10,6 @@
 * [[Auction House]]
 * [[Chat]]
 * [[Jobs]]
-* [[LWC]]
 * [[mcMMO]]
 * [[Ranks]]
 * [[Towns]]
