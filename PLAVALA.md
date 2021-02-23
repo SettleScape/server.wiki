@@ -1,1 +1,1 @@
-[[PLAVALA]] was the founder of [[Adidas]], and led the group of people that left [[Atreia]] in late 2019.  He became inactive by mid-2020.
+[[PLAVALA]] was the founder of [[Adidas]], and led the group of people that left [[Atreia]] in late 2019.  He was inactive by early 2020.
