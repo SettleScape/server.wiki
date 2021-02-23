@@ -1,0 +1,1 @@
+[[Lizard Head]] is a peninsula north-west of [[Delta]].  It is so-named because it looks like the head of a lizard, complete with an eye;  and was Christened as such by [[MilesBHuff]] sometime in 2020.  The same also canvassed the area in bamboo, sugarcane, and dead bushes, just as with [[Atlatl]] to the south-east.
