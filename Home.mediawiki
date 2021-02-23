@@ -22,10 +22,12 @@
 
 ; Nations
 
+* [[Bogum]]
 * [[Morenia]]
 
 ; Towns
 
+* [[Adidas]]
 * [[Aikau]]
 * [[Delta]]
 * [[Mithrandir]]
@@ -34,6 +36,5 @@
 
 ; Ex-Towns
 
-* [[Adidas]]
 * [[Eventide]]
 * [[Hawthorne]]
