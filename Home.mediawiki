@@ -20,8 +20,13 @@
 * [[Welcome]]
 * [[Spawn]]
 
+; Nations
+
+* [[Morenia]]
+
 ; Towns
 
+* [[Aikau]]
 * [[Delta]]
 * [[Mithrandir]]
 * [[Tarn]]
