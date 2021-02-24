@@ -13,8 +13,8 @@ You can find some very handy info in the #about channel;  and admins post update
 
 == Upkeep ==
 
-SettleScape is hosted on a bare Linux server by [https://www.meloncube.net Meloncube], and maintained solely by its admins.
-It costs $12/mo to keep the server online.  As this is a small, private server, all players are encouraged to pitch in and not leech off the system.
+SettleScape is hosted on a bare Linux server by [https://www.kamatera.com Kamatera], and maintained solely by its admins.
+It costs $15/mo to keep the server online.  As this is a small, private server, all players are encouraged to pitch in and not leech off the system.
 
 * [https://Patreon.com/settlescape Patreon]
 * [https://PayPal.me/MilesBHuff PayPal]
@@ -34,6 +34,10 @@ As a point of trivia, SettleScape is the first of these many servers that has no
 In September 2019, Atreia, a Bedrock Realm, migrated to SettleScape, and founded the town of [[Adidas]].
 
 In January 2020, the server experienced a growth spurt, with several new players joining the server, and some even founding towns.
+
+In late 2020, the server experienced a lull, as the core players moved on to other games.
+
+In early 2021, the server returned to activity, as all the core players returned at the same time.
 
 = See also =
 
