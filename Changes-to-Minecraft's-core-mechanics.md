@@ -4,4 +4,3 @@ There are many tweaks to core vanilla game mechanics in SettleScape.  This artic
 * Buried ores are sent to the client as plain stone;  so it is difficult to X-ray effectively.
 * Parrots do not fall off your shoulder when you fall.  Instead, you must crouch.
 * The End's Exit Portal does not play the end-game credits.
-* All chunks are slime chunks.
