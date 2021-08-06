@@ -1,0 +1,7 @@
+== Perks ==
+
+* '''@donors''' rank on Discord
+* '''Donor''' rank in-game
+* The ability to change your job(s)
+* The ability to fly when in towns
+* The ability to AFK without getting kicked for inactivity
