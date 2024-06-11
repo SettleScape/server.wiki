@@ -1,1 +1,0 @@
-The Axe is a peninsula north-west of [[Geography/Lizard Head]], named for the fact that it looks like an axe.  It is purely composed of a beach biome.  It contains some ravines and ponds which were originally underground before [[Swenthorian]] collapsed them.
