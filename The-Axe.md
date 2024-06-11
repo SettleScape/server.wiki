@@ -1,0 +1,1 @@
+The Axe is a peninsula north-west of [[Lizard Head]].  It is purely composed of a beach biome.  It contains some ravines and ponds which were originally underground before [[MilesBHuff]] collapsed them.
