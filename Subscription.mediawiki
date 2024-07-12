@@ -1,3 +1,5 @@
+This page details the perks of financial subscription to SettleScape.
+
 == Member-Donor ==
 * '''@members''' rank on Discord
 * '''@donors''' rank on Discord
