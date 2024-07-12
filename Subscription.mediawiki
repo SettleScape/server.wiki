@@ -10,7 +10,7 @@
 * The ability to AFK without getting kicked for inactivity (You're paying for what you cost the server by being online.)
 * Special cosmetic perks (like formatting/coloring your nickname, wearing any block as a hat, adding lore to items, sending colorful messages, using non-standard colors)
 * Certain quality of life features from primary ranks are accessible without achieving those ranks.
-* Certain restrictions placed on new accounts (like not placing lava) are restricted.
+* Certain restrictions placed on new accounts (like not placing lava) are lifted.
 * All of the benefits of Donation
 
 == Donors ==
