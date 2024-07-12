@@ -1,0 +1,24 @@
+== Member-Donors ==
+* '''@members''' rank on Discord
+* '''@donors''' rank on Discord
+* '''Member-Donor''' rank in-game
+* The benefits of Donation and Membership in one
+
+== Members ==
+* '''@members''' rank on Discord
+* '''Member''' rank in-game
+* The ability to AFK without getting kicked for inactivity (You're paying for what you cost the server by being online.)
+* All of the benefits of Donation
+* Special cosmetic perks (like formatting/coloring your nickname, wearing any block as a hat, adding lore to items, sending colorful messages, using non-standard colors)
+* Certain quality of life features from primary ranks are accessible without achieving those ranks.
+* Certain restrictions placed on new accounts (like not placing lava) are restricted.
+
+== Donors ==
+* '''@donors''' rank on Discord
+* '''Donor''' rank in-game
+* You access all of the normally attainable cosmetic abilities without having to achieve the rank they are normally unlocked at.
+
+== Boosters ==
+* '''@boosters''' rank on Discord
+* '''Booster''' rank in-game
+* You get the same benefits as donors.
