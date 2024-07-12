@@ -1,10 +1,10 @@
-== Member-Donors ==
+== Member-Donor ==
 * '''@members''' rank on Discord
 * '''@donors''' rank on Discord
 * '''Member-Donor''' rank in-game
 * The benefits of Donation and Membership in one
 
-== Members ==
+== Member ==
 * '''@members''' rank on Discord
 * '''Member''' rank in-game
 * The ability to AFK without getting kicked for inactivity (You're paying for what you cost the server by being online.)
@@ -15,14 +15,14 @@
 * The ability to help decide on the server's future via polls and discussions.
 * All of the benefits of Donation.
 
-== Donors ==
+== Donor ==
 * '''@donors''' rank on Discord
 * '''Donor''' rank in-game
 * You access all of the normally attainable cosmetic abilities without having to achieve the rank they are normally unlocked at.
 * Access to the live chat log on the server Discord without first achieving the normally requisite primary rank.
 * Increased likelihood that the server will still be persist through the ages.
 
-== Boosters ==
+== Booster ==
 * '''@boosters''' rank on Discord
 * '''Booster''' rank in-game
 * You get the same benefits as donors.
