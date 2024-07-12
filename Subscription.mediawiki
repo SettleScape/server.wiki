@@ -11,12 +11,16 @@
 * Special cosmetic perks (like formatting/coloring your nickname, wearing any block as a hat, adding lore to items, sending colorful messages, using non-standard colors)
 * Certain quality of life features from primary ranks are accessible without achieving those ranks.
 * Certain restrictions placed on new accounts (like not placing lava) are lifted.
-* All of the benefits of Donation
+* Priority support.
+* The ability to help decide on the server's future via polls and discussions.
+* All of the benefits of Donation.
 
 == Donors ==
 * '''@donors''' rank on Discord
 * '''Donor''' rank in-game
 * You access all of the normally attainable cosmetic abilities without having to achieve the rank they are normally unlocked at.
+* Access to the live chat log on the server Discord without first achieving the normally requisite primary rank.
+* Increased likelihood that the server will still be persist through the ages.
 
 == Boosters ==
 * '''@boosters''' rank on Discord
