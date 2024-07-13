@@ -10,6 +10,7 @@ This page details the perks of financial subscription to SettleScape.
 * '''@members''' rank on Discord
 * '''Member''' rank in-game
 * The ability to AFK without getting kicked for inactivity (You're paying for what you cost the server by being online.)
+* The ability to fly, with limitations:  only in a town that you are a member of, or that is in the same nation as your town, or that is allied to your town.  While flight is enabled, you cannot PvP, and you cannot gain Acrobatics experience in mcMMO. 
 * Special cosmetic perks (like formatting/coloring your nickname, wearing any block as a hat, adding lore to items, sending colorful messages, using non-standard colors)
 * Certain quality of life features from primary ranks are accessible without achieving those ranks.
 * Certain restrictions placed on new accounts (like not placing lava) are lifted.
