@@ -1,0 +1,17 @@
+The '''Overworld origin''', often known as "Origin" for short, is located at the origin of the [[Overworld]] (coordinates {0,0}) and for many years was where all players started their journey in [[Settlers MC]] and [[SettleScape]].  It was the first structure to be built on the [[Settlers MC#Foundation|server]] (by [[Swenthorian]]), and is a mostly-underwater glass-and-steel structure located just on the edge of a large coral reef.  It is right in the center of the [[Western Sea]].  The entire origin region is protected to help prevent any always-loaded spawn chunks from decreasing the server TPS, and also to encourage players to build far away from the world origin (the origin region's oceanic biomes also assist with this goal.).
+
+= Activities =
+
+There is not much to do at Origin by design — players are encouraged to read the wiki, get on a boat, and leave.
+Regardless, there ''are'' beds for sleeping, community chests and Enderchests, a series of books (which have since been supplanted by this wiki), and an unused server shop.  On the bottom floor are a Nether portal leading to the [[Origin (Nether)|Nether origin]] (Prior to version 1.16, this went to the [[server jail]].), an End portal, a map wall, and a few empty portal frames to be used for future expansions.
+
+= Lore =
+
+The stained glass at Origin is composed of 4 colors: lime, light blue, magenta, and orange.  These colors (plus the light gray of the iron blocks) correspond to the colors of the server [[ranks]], in order.  Each of the four hues is 90° apart, making them all equidistant from their neighboring hues on a color cylinder.  Additionally, the diagonal in which each color lies was chosen in rough accordance with the four corners of a circle in conventional Ceremonial Magick, wherein Earth is green and North, Water is blue and West, Air is yellow and East, and Fire is red and South.  Averaging yellow and red yields orange for the Southeast;  averaging red and blue yields magenta for the Southwest;  averaging blue and green yields cyan for the Northwest (represented by Light Blue);  and averaging green and yellow yields yellow-green for the Northeast (represented by Lime).  Accordingly, each non-Wanderer rank is associated not only with a specific color, but also with a direction and two classical elements.  Wanderer has only one element, Spirit.
+
+When Origin was also Spawn, some significance was placed in the cardinal direction a player first chose to travel.
+
+= See also =
+* [[Welcome]]
+* [[Origin (Nether)]]
+* [[Spawn]]
