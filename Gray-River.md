@@ -1,0 +1,1 @@
+The '''Gray River''' is the third and furthest of the rivers bounding [[Delta]]. It was named in opposition to the [[Silver River|White River]] and the [[River Ebon|Black River]], though its name can also be said to reflect the color of the many birch trees surrounding it. It is exceptionally long.
