@@ -1,0 +1,1 @@
+'''Hoagie's Mushrooms''' are a series of nondescript-but-out-of-place red mushroom trees built throughout the world by [[Papa Hoagie]], each containing supplies to help adventurers on their way.
