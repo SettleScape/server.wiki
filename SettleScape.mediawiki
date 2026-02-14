@@ -32,7 +32,7 @@ In mid-2022, the monumental task of updating to 1.18 began. Of particular note t
 
 From 2023 through 2025 the server was mostly idle. Swen, Bagu, Hoagie, Middie, HowdeyFlowey, and YoungBlood continued to bankroll the project despite inactivity, though the latter two eventually stopped.
 
-In mid-2024, in response to strict new restrictions in the MUG (Minecraft User Guidelines) and severe budgetary shortfalls, Swen reworked the server's pricing scheme and the benefits available to subscribers. Swen also deployed a website at https://settlescape.org detailling the server and its rules. Swen shut Middie's casino down out of an abundance of caution, as neither Swen's domicile state nor the server's host state permit gambling in a way that would clearly permit it.
+In mid-2024, in response to strict new restrictions in the MUG (Minecraft User Guidelines) and severe budgetary shortfalls, Swen reworked the server's pricing scheme and the benefits available to subscribers. Swen also deployed a website at https://settlescape.org detailling the server and its rules; and then shut Middie's casino down out of an abundance of caution, as neither Swen's domicile state nor the server's host state permit gambling in a way that would clearly permit it.
 
 In early 2026, Swen and Middie returned to activity, though the server still runs Minecraft 1.17.1.
 
