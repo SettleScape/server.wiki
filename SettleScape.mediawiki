@@ -24,7 +24,7 @@ In January 2020, the server experienced a growth spurt, with several new players
 
 In late 2020, the server experienced a lull, as the core players moved on to other games.
 
-In early 2021, the server returned to activity, as all the core players returned at the same time. With the release of 1.16, all were eager to play it at launch, even though to update SettleScape to 1.16 before the release of 1.17 would be a violation of the server's update policy. To sate this eagerness, Swen launched a second server with the same seed and a carefully-selected Nether seed which logically reflected the Overworld seed, named "BetaScape". Everyone started from scratch in this world, with spawn being a bedrock cage forcing entrance to the Nether. Players survived in the Nether without access to the Overworld until, eventually, Swen and Hoagie Man built a portal and arrived at the site of what was, in SettleScape, the town of Delta. When 1.17 came out, SettleScape was finally upgraded to 1.16. The old Nether was replaced with the Nether from BetaScape, and builds in BetaScape's Overworld and SettleScape's old Nether were carefully preserved through this transition.
+In early 2021, the server returned to activity, as all the core players returned at the same time. With the release of 1.16, all were eager to play it at launch, even though to update SettleScape to 1.16 before the release of 1.17 would be a violation of the server's update policy, and would require disabling most of the plugins, as many had not yet updated to support 1.16. To sate this eagerness, Swen launched a second server with the same seed and a carefully-selected Nether seed which logically reflected the Overworld seed, named "BetaScape". Everyone started from scratch in this world, with spawn being a bedrock cage forcing entrance to the Nether. Players survived in the Nether without access to the Overworld until, eventually, Swen and Hoagie Man built a portal and arrived at the site of what was, in SettleScape, the town of Delta. When 1.17 came out, SettleScape was finally upgraded to 1.16. The old Nether was replaced with the Nether from BetaScape, and builds in BetaScape's Overworld and SettleScape's old Nether were carefully preserved through this transition.
 
 In early 2022, the server upgraded to 1.17. By now, activity was beginning to slow down; nevertheless, the core four of Swen, Bagu, Middie, and Hoagie remained fairly constant, with periodic contributions from HK.
 
@@ -34,7 +34,7 @@ From 2023 to early 2026, the server was mostly idle. Swen, Bagu, Hoagie, Middie,
 
 In mid-2024, in response to strict new restrictions in the MUG (Minecraft User Guidelines) and severe budgetary shortfalls, Swen reworked the server's pricing scheme and the benefits available to subscribers. Swen also deployed a website at https://settlescape.org detailling the server, including its rules. The Delta casino was shut down, out of an abundance of caution, as neither Swen's domicile state nor the server's host state permit gambling in a way that would clearly permit said casino.
 
-In early 2026, Swen and Middie returned to activity.
+In early 2026, Swen and Middie returned to activity, though the server still runs Minecraft 1.17.1.
 
 = See also =
 
