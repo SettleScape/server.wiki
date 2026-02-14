@@ -20,7 +20,7 @@ As a point of trivia, SettleScape is the first of these many servers that has no
 
 In September 2019, Atreia, a Bedrock Realm, migrated to SettleScape, and founded the town of [[Adidas]].
 
-In January 2020, the server experienced a growth spurt, with several new players joining the server, and some even founding towns. Swena worked hard on improving the server through better plugins and configurations.
+In January 2020, the server experienced a growth spurt, with several new players joining the server, and some even founding towns. Swen worked hard on improving the server through better plugins and configurations.
 
 In late 2020, the server experienced a lull, as the core players moved on to other games.
 
