@@ -1,23 +1,10 @@
-= About =
-
-== Development ==
-
-SettleScape is a Java-edition Minecraft server running a custom configuration.  This configuration can be found on [
+'''SettleScape''' is a Java-edition Minecraft server running a custom configuration.  This configuration can be found on [
 https://github.com/SettleScape/server GitHub], where you may can [https://github.com/SettleScape/server/issues file bug reports], make suggestions, and even [https://github.com/SettleScape/server/pulls make pull requests] for new code.
 
-== Community ==
+SettleScape also has a [https://settlescape.org website], a [https://map.settlescape.org map], and a [https://discord.gg/VFs4QJj Discord server].  Players are required to link their Discords to their Minecraft accounts in order to play on the server.
 
-SettleScape has its own [https://discord.gg/VFs4QJj Discord server].  You are highly encouraged to join, and virtually every person on the server is on the Discord.
-
-You can find some very handy info in the #about channel;  and admins post updates about the server in the #news channel.
-
-== Upkeep ==
-
-SettleScape is hosted on a bare Linux server by [https://www.kamatera.com Kamatera], and maintained solely by its admins.
-It costs $15/mo to keep the server online.  As this is a small, private server, all players are encouraged to pitch in and not leech off the system.
-
-* [https://Patreon.com/settlescape Patreon]
-* [https://PayPal.me/MilesBHuff PayPal]
+The Minecraft server itself is hosted on a bare Linux VPS by [https://www.kamatera.com Kamatera], and maintained solely by [[Swenthorian]].
+It costs Swen over $30/mo to keep the server online, and revenues have historically fallen well-short of that figure.  Accordingly, [https://github.com/sponsors/SettleScape all players are strongly encouraged to pitch in] and not leech off the system.
 
 = History =
 
